@@ -18,14 +18,14 @@
     "source": "OKX USDT永续合约自上市以来的1D历史K线低点"
   },
   "IRYS-USDT-SWAP": {
-    "all_time_low": 0.01172,
-    "threshold": 0.014063999999999998,
+    "all_time_low": 0.00939,
+    "threshold": 0.011268,
     "triggered": true,
     "source": "OKX USDT永续合约自上市以来的1D历史K线低点"
   },
   "LAB-USDT-SWAP": {
-    "all_time_low": 0.02355,
-    "threshold": 0.02826,
+    "all_time_low": 0.01565,
+    "threshold": 0.01878,
     "triggered": true,
     "source": "OKX USDT永续合约自上市以来的1D历史K线低点"
   },
@@ -54,14 +54,14 @@
     "source": "OKX USDT永续合约自上市以来的1D历史K线低点"
   },
   "APT-USDT-SWAP": {
-    "all_time_low": 0.3352,
-    "threshold": 0.40224,
+    "all_time_low": 0.2864,
+    "threshold": 0.34368,
     "triggered": true,
     "source": "OKX USDT永续合约自上市以来的1D历史K线低点"
   },
   "TRUMP-USDT-SWAP": {
-    "all_time_low": 0.6826,
-    "threshold": 0.81912,
+    "all_time_low": 0.6244,
+    "threshold": 0.74928,
     "triggered": true,
     "source": "OKX USDT永续合约自上市以来的1D历史K线低点"
   },
