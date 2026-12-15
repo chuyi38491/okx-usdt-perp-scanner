@@ -20,13 +20,13 @@
   "IRYS-USDT-SWAP": {
     "all_time_low": 0.00939,
     "threshold": 0.011268,
-    "triggered": false,
+    "triggered": true,
     "source": "OKX USDT永续合约自上市以来的1D历史K线低点"
   },
   "LAB-USDT-SWAP": {
     "all_time_low": 0.01565,
     "threshold": 0.01878,
-    "triggered": false,
+    "triggered": true,
     "source": "OKX USDT永续合约自上市以来的1D历史K线低点"
   },
   "HYPE-USDT-SWAP": {
@@ -62,7 +62,7 @@
   "TRUMP-USDT-SWAP": {
     "all_time_low": 0.6244,
     "threshold": 0.74928,
-    "triggered": false,
+    "triggered": true,
     "source": "OKX USDT永续合约自上市以来的1D历史K线低点"
   },
   "DOGE-USDT-SWAP": {
