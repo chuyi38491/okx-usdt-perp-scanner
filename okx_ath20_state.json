@@ -56,13 +56,13 @@
   "APT-USDT-SWAP": {
     "all_time_low": 0.2864,
     "threshold": 0.34368,
-    "triggered": true,
+    "triggered": false,
     "source": "OKX USDT永续合约自上市以来的1D历史K线低点"
   },
   "TRUMP-USDT-SWAP": {
     "all_time_low": 0.6244,
     "threshold": 0.74928,
-    "triggered": true,
+    "triggered": false,
     "source": "OKX USDT永续合约自上市以来的1D历史K线低点"
   },
   "DOGE-USDT-SWAP": {
